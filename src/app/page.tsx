@@ -1,13 +1,8 @@
+import { ContactLinks } from "@/components/ContactLinks"
 import { Footer } from "@/components/Footer"
 import { ParticleTextEffect } from "@/components/ParticleTextEffect"
 
 const PARTICLE_WORDS = ["HELLO", "I'M JOSHUA", "I BUILD", "I CREATE", "I'M MULTI-TALENTED"]
-
-const links = [
-  { label: "GitHub", href: "https://github.com/AVJoshua" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/0xjoshua" },
-  { label: "Email", href: "mailto:akalihujoshua@gmail.com" },
-]
 
 const projects = [
   {
@@ -99,19 +94,7 @@ export default function Home() {
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-2xl font-semibold text-white">Contact</h2>
             <p className="mt-4 text-white/60">Let&apos;s connect.</p>
-            <div className="pointer-events-auto mt-8 flex flex-wrap justify-center gap-6">
-              {links.map((link) => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  target={link.href.startsWith("mailto") ? undefined : "_blank"}
-                  rel={link.href.startsWith("mailto") ? undefined : "noopener noreferrer"}
-                  className="text-sm text-white/60 underline-offset-4 transition-colors hover:text-white hover:underline"
-                >
-                  {link.label}
-                </a>
-              ))}
-            </div>
+            <ContactLinks />
           </div>
         </section>
 
