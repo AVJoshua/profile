@@ -4,9 +4,9 @@ import { ParticleTextEffect } from "@/components/ParticleTextEffect"
 const PARTICLE_WORDS = ["HELLO", "I'M JOSHUA", "I BUILD", "I CREATE", "I'M MULTI-TALENTED"]
 
 const links = [
-  { label: "GitHub", href: "https://github.com" },
-  { label: "LinkedIn", href: "https://linkedin.com" },
-  { label: "Email", href: "mailto:hello@example.com" },
+  { label: "GitHub", href: "https://github.com/AVJoshua" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/0xjoshua" },
+  { label: "Email", href: "mailto:akalihujoshua@gmail.com" },
 ]
 
 const projects = [
